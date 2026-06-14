@@ -211,13 +211,3 @@ analytics    (id, call_id, duration_seconds, word_count, speaking_speed_wpm, act
 | AI Analysis | Google Gemini 3.5 Flash |
 | Database | PostgreSQL 15 |
 | Infrastructure | Docker, Docker Compose |
-
----
-
-## Resume Bullets
-
-> Built an event-driven AI conversation intelligence platform using FastAPI, Kafka, PostgreSQL, Docker, and Whisper, automating transcription and conversational analysis workflows.
-
-> Designed asynchronous processing pipelines with Kafka producers and consumers, reducing coupling between transcription and AI analysis services.
-
-> Implemented scalable backend APIs and data models to manage audio processing, transcript generation, and conversational analytics.
